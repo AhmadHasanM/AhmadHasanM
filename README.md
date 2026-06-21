@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi there! 👋 I’m Ahmad Hasan Mubarok, a fresh graduate passionate about Data Science, Machine Learning, and Artificial Intelligence. I’m open to collaborate on projects related to AI, Machine Learning, Data Science, and Data Analysis. Currently, I’m expanding my knowledge in AI Engineering, including Cloud, LLMs, and API integrations. Feel free to ask me about AI workflows, data-driven solutions, or system development.
+Hi there! 👋 I’m Ahmad Hasan Mubarok, an AI Engineer with specialized expertise in building production-grade AI solutions using large language models (LLMs), Retrieval Augmented Generation (RAG), LangChain/LangGraph, time-series forecasting (Prophet/Transformers), and full-stack development. Hands-on experience from an intensive Machine Learning training program and professional roles engineering end-to-end AI platforms integrating NLP pipelines, chatbots, forecasting models, and data warehouse connectivity. Proficient in Python, React, Node.js, Golang, and Docker for scalable deployments. Passionate about transforming complex data into actionable business value through innovative, reliable AI systems. Seeking opportunities to drive impact in AI engineering and intelligent automation.
 
 
 ## 🌐 Socials:
